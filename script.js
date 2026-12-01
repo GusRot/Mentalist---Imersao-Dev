@@ -68,8 +68,5 @@ window.onload = function () {
     <h2 class="resultado" id="resultado"></h2>
     <h2 class="resultado" id="resultado2"></h2>
   </main>
-  <a href="https://alura.com.br/" target="_blank">
-    <img src="imagens/alura-logo.svg" alt="" class="alura-logo">
-  </a>
-  <p class="alura">OBS: O HTML e CSS foram aproveitados pela imersão DEV da Alura</p>`;
+  <p class="alura">OBS: O HTML e CSS foram aproveitados pela imersão DEV da <a href="https://alura.com.br/" target="_blank" rel="noopener">Alura</a></p>`;
 };
